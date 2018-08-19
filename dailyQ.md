@@ -15,3 +15,17 @@
 * I know who i am, I know who I am
 * that's not first step, the first step is usually I know who i am not
 * Process of elimination
+* It doesn't matter. If you practice something over and over and over again.
+* you become really good at it.and that's why people are so good at distraction because it's what they pratice
+* and then people say things like technology are great distractors, right ?
+* Are they distractors ? I'd like to say no first then yes, but mostly no. 
+* so how do we become good at concentrating..?
+* We start by understanding the mind.
+* Alright, all of us have a mind. It's the most powerful tool in the world
+* Once you know how the mind works you can control it and once you can control it 
+* you can focus it. you can't focus or concentrate something you don't understand
+* So how does the mind work? 
+* there's two things that you need to understand 
+* one is awareness 
+* and one is the mind 
+* so I'll take few moments to explain this to you and share what they are
