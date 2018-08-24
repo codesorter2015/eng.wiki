@@ -1,1 +1,2 @@
 * You actually don't need to do anything complex on this. The URL though seems dynamic, but works fine through code as well. The reason it doesn't work is that you need to understand what is happening in the background.
+* I'd follow the second approach and inject JS code into the page
