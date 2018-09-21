@@ -3,3 +3,6 @@
 * Ahh one spelling error always seems to sneak by. Thanks for the heads up Mr.x, I'll get it changed!
 * If this approach works out, we are in a good shape.
 * Quick update on the issue
+* I hope this figure make sense.
+* All i did was I took my date set on top
+* What the learning algorithm might do is fit a straight line to the data
