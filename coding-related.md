@@ -6,3 +6,5 @@
 * I hope this figure make sense.
 * All i did was I took my date set on top
 * What the learning algorithm might do is fit a straight line to the data
+* If asking a question, provide as much information as possible, what you’ve already considered, what you’ve already read,etc.
+* I would love to understand what others think
