@@ -1,0 +1,1 @@
+* It's a good usecase though. I'll keep this open until we have a nice solution for this.
