@@ -1,0 +1,1 @@
+* your ambition is the fuel that pierces the darkness in the world
