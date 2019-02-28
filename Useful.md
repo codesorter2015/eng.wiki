@@ -1,1 +1,4 @@
 * your ambition is the fuel that pierces the darkness in the world
+* let your life rain love and compassion
+* your aim always is to help the society 
+* your child-like innocence is enough to spread the love to each and everyone in the world
